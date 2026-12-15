@@ -1,33 +1,22 @@
 # **IMPORTANT** : Nouvelle version du site disponible !
 ### Nin-tage | version 1.3 : https://tzer0-gx.infinityfree.io/index.php
 
-## Merci de suivre le lien ci-dessus et de **ne pas utiliser le site hébergé sur GitHub**, seul le **code** est publié sur GitHub, l'hébergement sera désormais sur infinityfree.com .
-
 #### Nouveautés et changements :
-- Fini les versions "indev", voici la première version fonctionnelle du site
-- Passage d'un site **statique** à un site **dynamique** avec :
-  - Intégration d'une base de donnée + d'un CRUD (Create, Read, Update, Delete)
-  - Possibilité de créer, gérer et supprimer un compte utilisateur
-  - Intégration d'un système de garde :
-     - "Limité" pour les ultilisateurs peu recommandables
-     - "Users" dès la création du compte
-     - "Admin" pour pouvoir ajouter / modifier le contenu directement sur le site.
-     - Le bouton "favori" intègre les jeux sélectionnés directement au compte. (et plus en local uniquement)
-Dû aux limitations imposées par GitHub, **le site est desormais hébergé sur InfinityFree.com**, cependant **les nouveautés et le code du site seront toujours disponnibles sur GitHub**.
-- Ajout du support des consoles "Super Nintendo" (1990) et "Nintendo 64" (1996)
-- Ajout des manuels en version .pdf ainsi que d'un lecteur directement intégré au site. 
+- Retour de la fonction notation des jeux
+- Ajout en favori des jeux enfin fonctionnel
+- Ajout d'un top 5 des jeux les mieux notés sur la page principale.
+- Toujours plus de jeux
+- |Admin| Possibilité de changer les informations d'un jeu directement depuis le site.
+- Ajout d'un bouton "Couper le son"
 
+° **Correction de bugs** : 
+- Le markdown dans la description des jeux fonctionne enfin.
+- Changer d'onglet ne reset pas le jeu
+- Utiliser les flèches du haut / bas en jeu ne fait plus remonter ou descendre la page web.
+- Réparation des jeux GameBoy Color qui... ne fonctionnaient tout simplement pas à cause d'un conflit de coeurs d'émulation.
+- Site depuis GitHub qui n'affichait pas les jeux à cause d'un conflit de sécurité entre GitHub et InfinityFree sur lequel est hébergé la base SQL.
 
-° **Retrait** temporaire de la fonction de notation des jeux.
-° **Bug connu** : La description des jeux, normalement en Markdown, ne fonctionne pas bien.
-                - Utiliser les flèches du haut / bas en jeu peut faire remonter ou descendre la page web.
-° **"Bientôt disponnible"** : - Véritable description des jeux.
-                              - Correction des bugs cités ci-dessus
-                              - d'avantage d'uploads
-                              - légère refonte de l'interface
-                              - d'avantage de personnalisation pour les comptes
-                              - Recommandations et notations
-                              - Nouveau système de classification par "tags".
+° **"Bientôt disponible"** : - Possibilité d'upload ses propres ROMs hébergées localement pour éviter les problèmes de droits d'auteur.
 
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
