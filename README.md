@@ -1,4 +1,4 @@
-# **IMPORTANT** : Nouvelle version du site disponible !
+Nouvelle version du site disponible !
 ### Nin-tage | version 1.3 : https://tzer0-gx.infinityfree.io/index.php
 
 #### Nouveautés et changements :
