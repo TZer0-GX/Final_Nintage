@@ -1,5 +1,5 @@
 # **IMPORTANT** : Nouvelle version du site disponible !
-### Nin-tage | version 1.0 : https://tzer0-gx.infinityfree.io/index.php
+### Nin-tage | version 1.3 : https://tzer0-gx.infinityfree.io/index.php
 
 ## Merci de suivre le lien ci-dessus et de **ne pas utiliser le site hébergé sur GitHub**, seul le **code** est publié sur GitHub, l'hébergement sera désormais sur infinityfree.com .
 
